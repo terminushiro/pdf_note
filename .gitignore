@@ -1,0 +1,8 @@
+# 自分の本棚（DB）とログは入れない
+data/
+.pdfnote/
+*.log
+*.bak-*
+__pycache__/
+*.pyc
+.venv/
